@@ -1,0 +1,9 @@
+{
+  "appId": "com.bruttuscipp.app",
+  "appName": "Bruttus-Cipp",
+  "webDir": "www",
+  "server": {
+    "url": "https://bruttus-cipp.base44.app/",
+    "cleartext": true
+  }
+}

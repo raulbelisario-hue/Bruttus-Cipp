@@ -3,7 +3,7 @@
   "appName": "Bruttus-Cipp",
   "webDir": "www",
   "server": {
-    "url": "https://bruttus-cipp.base44.app/",
+    "url": "https://base44.app",
     "cleartext": true
   }
 }
